@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دانلود بازی ۸ و ۹</title>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;overflow-x:hidden;color:#fff6dc;text-align:center;line-height:1.9;font-family:Vazirmatn,Tahoma,sans-serif;background:radial-gradient(circle at 50% 22%,#13875f,#06382b 45%,#02110e 85%) #02110e}
+main{max-width:440px;margin:auto;padding:30px 20px}
+.fan{position:relative;height:250px;direction:ltr}
+.card{position:absolute;left:calc(50% - 65px);top:30px;width:130px;height:190px;border-radius:14px;background:linear-gradient(150deg,#fff,#e9dfc8);border:3px solid #f7cf6b;box-shadow:0 16px 30px #000a,0 0 28px #f7cf6b66;transform-origin:50% 120%;color:#17131a;font:72px/1 Lalezar,Tahoma,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;animation:deal .9s cubic-bezier(.2,1.4,.4,1) both}
+.card i{font-style:normal;font-size:52px}
+.red{color:#c8102e}
+.a{--r:-24deg}.b{--r:0deg;animation-delay:.15s}.c{--r:24deg;animation-delay:.3s}
+.card{transform:rotate(var(--r))}
+@keyframes deal{from{opacity:0;transform:translateY(-200px) rotate(360deg)}to{opacity:1;transform:rotate(var(--r))}}
+h1{font:4rem/1.3 Lalezar,Tahoma,sans-serif;margin:14px 0 0;color:#f7cf6b;text-shadow:0 3px 0 #8a5a0b,0 0 26px #f7b73199}
+.btn{display:block;margin:24px 0 30px;padding:14px;border-radius:50px;background:linear-gradient(#ffe9a3,#f2b529);color:#2a1800;font:1.7rem Lalezar,Tahoma,sans-serif;text-decoration:none;box-shadow:0 6px 0 #8a5a0b,0 0 34px #f7b73188;animation:glow 2s ease-in-out infinite alternate}
+.btn:active{translate:0 5px;box-shadow:0 1px 0 #8a5a0b}
+.btn:focus-visible{outline:3px solid #fff}
+@keyframes glow{to{box-shadow:0 6px 0 #8a5a0b,0 0 58px #ffd05c}}
+section{text-align:right;padding:4px 20px;border-radius:20px;background:#0006;border:1px solid #f7cf6b55}
+h2{font:1.6rem Lalezar,Tahoma,sans-serif;color:#f7cf6b;margin:10px 0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <div class="fan" aria-hidden="true">
+    <div class="card a">۸<i>♠</i></div>
+    <div class="card b red">۹<i>♥</i></div>
+    <div class="card c">۸<i>♣</i></div>
+  </div>
+  <h1>بازی ۸ و ۹</h1>
+  <p>بازی کارتی اندروید</p>
+  <a class="btn" href="https://github.com/aminshmax1-sys/game89/releases/latest/download/8_9-v50.apk">دانلود بازی</a>
+  <section>
+    <h2>راهنمای نصب</h2>
+    <ol>
+      <li>دکمه‌ی دانلود را بزنید.</li>
+      <li>فایل دانلودشده را باز کنید.</li>
+      <li>اگر گوشی پرسید، اجازه‌ی نصب از این منبع را بدهید.</li>
+    </ol>
+  </section>
+</main>
+</body>
+</html>
